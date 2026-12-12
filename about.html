@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us - Spice wellness</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #faf9ed;
+    color: #294b31;
+}
+
+header {
+    background: #173e25;
+    color: white;
+    padding: 14px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: #c3e38b;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    margin: 0 7px;
+}
+
+nav a:hover {
+    color: #c6e78a;
+}
+
+.about {
+    padding: 35px 6%;
+    background: linear-gradient(120deg, #fffef5, #edf5dc);
+}
+
+.main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.text {
+    flex: 1;
+}
+
+.text h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+    color: #204b2d;
+}
+
+.text h3 {
+    color: #4e963d;
+    margin-bottom: 15px;
+}
+
+.text p {
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+.picture {
+    flex: 1;
+    text-align: center;
+}
+
+.picture img {
+    width: 100%;
+    max-width: 350px;
+    border-radius: 15px;
+}
+
+.benefits {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 30px;
+    text-align: center;
+}
+
+.card {
+    padding: 15px 8px;
+    border-right: 1px solid #dce5ce;
+}
+
+.circle {
+    width: 48px;
+    height: 48px;
+    background: #26783c;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 12px;
+    font-size: 23px;
+}
+
+.card h4 {
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.card p {
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+footer {
+    background: #173e25;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    font-size: 12px;
+}
+
+@media (max-width: 600px) {
+    header {
+        justify-content: center;
+    }
+
+    nav {
+        text-align: center;
+        line-height: 2.2;
+    }
+
+    .main {
+        flex-direction: column;
+    }
+
+    .picture img {
+        max-width: 280px;
+    }
+
+    .benefits {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        border-right: none;
+        border-bottom: 1px solid #dce5ce;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Spice wellness</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="our spices.html">Spices</a>
+        <a href="Benefits.html">Benefits</a>
+        <a href="recipes.html">Recipes</a>
+       <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="about">
+
+    <div class="main">
+
+        <div class="text">
+            <h1>About Us</h1>
+            <h3>Good Spices &nbsp; Good Health</h3>
+
+            <p>
+                At Spice wellness, we believe in the power of nature.
+                Our mission is to bring the goodness of natural
+                spices to your kitchen and your life.
+            </p>
+
+            <p>
+                We share trusted information about spices,
+                their benefits, uses and simple ways to include
+                them in your daily routine.
+            </p>
+        </div>
+
+        <div class="picture">
+            <img src="about.jpg"
+                 alt="Natural spices in a wooden bowl">
+        </div>
+
+    </div>
+
+    <div class="benefits">
+
+        <div class="card">
+            <div class="circle">♧</div>
+            <h4>Natural & Pure</h4>
+            <p>No artificial colours<br>or preservatives</p>
+        </div>
+
+        <div class="card">
+            <div class="circle">♡</div>
+            <h4>Health Focused</h4>
+            <p>Spices for a<br>better tomorrow</p>
+        </div>
+
+        <div class="card">
+            <div class="circle">✿</div>
+            <h4>Traditional Knowledge</h4>
+            <p>Backed by<br>ancient wisdom</p>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    Spice wellness | Nature's Goodness in Every Pinch
+</footer>
+
+</body>
+</html>
